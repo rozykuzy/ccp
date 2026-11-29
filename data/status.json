@@ -1,6 +1,6 @@
 {
- "day": "2026-11-29",
- "issue": 63,
+ "day": "2026-11-30",
+ "issue": 64,
  "rates": {
   "USD": 1335,
   "GBP": 1752,
@@ -37,13 +37,13 @@
   "from": "ECB"
  },
  "stats": {
-  "added": 13,
-  "back": 4,
-  "changed": 181,
-  "drops": 181,
-  "rises": 0,
+  "added": 23,
+  "back": 2,
+  "changed": 20,
+  "drops": 12,
+  "rises": 8,
   "recur": 0,
-  "vanished": 21,
+  "vanished": 13,
   "held": [],
   "flood": []
  },
@@ -67,19 +67,19 @@
   },
   "rakuma": {
    "ok": true,
-   "read": 616,
-   "kept": 616,
+   "read": 609,
+   "kept": 609,
    "complete": true,
    "pages": 16,
-   "sec": 39
+   "sec": 38
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 64,
-   "kept": 64,
+   "read": 63,
+   "kept": 63,
    "complete": true,
    "pages": 2,
-   "sec": 5
+   "sec": 4
   },
   "secondstreet": {
    "ok": false,
@@ -92,7 +92,7 @@
    "kept": 40,
    "complete": false,
    "pages": 1,
-   "sec": 2
+   "sec": 1
   },
   "mercari_jp": {
    "ok": true,
@@ -100,30 +100,30 @@
    "kept": 449,
    "complete": true,
    "pages": 7,
-   "sec": 100
+   "sec": 97
   },
   "ff_new": {
    "ok": true,
-   "kept": 3,
-   "candidates": 3,
-   "read": 3,
-   "notBrand": 0,
+   "kept": 1,
+   "candidates": 2,
+   "read": 2,
+   "notBrand": 1,
    "pages": 18,
    "reached": true,
-   "newest": "2026-11-28T19:59:52.000Z",
+   "newest": "2026-11-29T19:59:58.000Z",
    "complete": false,
-   "sec": 51
+   "sec": 49
   },
   "ff_check": {
    "ok": true,
    "checked": 28,
-   "sec": 71
+   "sec": 70
   },
   "grailed": {
    "ok": true,
-   "kept": 1653,
-   "cards": 1653,
-   "total": 1653,
+   "kept": 1662,
+   "cards": 1662,
+   "total": 1662,
    "calls": 15,
    "complete": true,
    "via": "search",
@@ -135,12 +135,12 @@
   }
  },
  "counts": {
-  "entries": 3347,
-  "items": 2059,
-  "grouped": 16,
-  "fresh": 13,
-  "changed": 181,
+  "entries": 3370,
+  "items": 2069,
+  "grouped": 14,
+  "fresh": 23,
+  "changed": 20,
   "sold": 60,
-  "gone": 1206
+  "gone": 1216
  }
 }

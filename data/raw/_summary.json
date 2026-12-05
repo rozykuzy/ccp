@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-03T19:00:58.392Z",
- "day": "2026-12-04",
+ "startedAt": "2026-12-04T23:57:01.279Z",
+ "day": "2026-12-05",
  "sources": {
   "yahoo_auctions": {
    "ok": true,
@@ -20,16 +20,16 @@
   },
   "rakuma": {
    "ok": true,
-   "read": 613,
-   "kept": 613,
+   "read": 611,
+   "kept": 611,
    "complete": true,
    "pages": 16,
    "sec": 38
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 65,
-   "kept": 65,
+   "read": 74,
+   "kept": 74,
    "complete": true,
    "pages": 2,
    "sec": 5
@@ -40,34 +40,37 @@
    "error": "www.2ndstreet.jp: robots.txt answered HTTP 403 — not reading the site"
   },
   "ff_brand": {
-   "ok": false,
-   "refused": false,
-   "error": "first page yielded no listings — markup changed or the page is blocked (see _diag.json)"
+   "ok": true,
+   "read": 40,
+   "kept": 40,
+   "complete": false,
+   "pages": 1,
+   "sec": 2
   },
   "mercari_jp": {
    "ok": true,
    "read": 471,
    "kept": 471,
    "complete": true,
-   "pages": 7,
-   "sec": 100
+   "pages": 8,
+   "sec": 139
   },
   "ff_new": {
    "ok": true,
-   "kept": 0,
-   "candidates": 1,
-   "read": 0,
+   "kept": 4,
+   "candidates": 4,
+   "read": 4,
    "notBrand": 0,
-   "pages": 21,
+   "pages": 39,
    "reached": true,
-   "newest": "2026-12-02T19:59:56.000Z",
+   "newest": "2026-12-04T19:59:44.000Z",
    "complete": false,
-   "sec": 51
+   "sec": 106
   },
   "ff_check": {
    "ok": true,
    "checked": 40,
-   "sec": 133
+   "sec": 100
   },
   "grailed": {
    "ok": true,
@@ -84,5 +87,5 @@
    "skipped": "EBAY_CLIENT_ID / EBAY_CLIENT_SECRET not set"
   }
  },
- "finishedAt": "2026-12-03T19:07:41.205Z"
+ "finishedAt": "2026-12-05T00:04:40.357Z"
 }

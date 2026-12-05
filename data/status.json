@@ -1,49 +1,49 @@
 {
- "day": "2026-12-04",
- "issue": 67,
+ "day": "2026-12-05",
+ "issue": 68,
  "rates": {
-  "USD": 1322,
-  "GBP": 1716,
-  "EUR": 1431,
-  "JPY": 824,
+  "USD": 1320,
+  "GBP": 1709,
+  "EUR": 1426,
+  "JPY": 820,
   "more": {
-   "AUD": 874.41,
-   "BRL": 235.03,
-   "CAD": 926.74,
-   "CHF": 1557.41,
-   "CNY": 198.46,
-   "CZK": 58.81,
-   "DKK": 191.45,
-   "HKD": 168.71,
-   "HUF": 3.87,
+   "AUD": 866.92,
+   "BRL": 231.41,
+   "CAD": 924.97,
+   "CHF": 1545.67,
+   "CNY": 197.86,
+   "CZK": 58.43,
+   "DKK": 190.76,
+   "HKD": 168.48,
+   "HUF": 3.86,
    "IDR": 0.07,
-   "ILS": 404.52,
-   "INR": 14.21,
-   "ISK": 10.44,
-   "MXN": 67.24,
-   "MYR": 317.02,
-   "NOK": 134.01,
-   "NZD": 713.93,
-   "PHP": 20.62,
-   "PLN": 322.8,
-   "RON": 267.84,
-   "SEK": 127.49,
-   "SGD": 1021.48,
-   "THB": 39.08,
-   "TRY": 25.97,
-   "ZAR": 76.18
+   "ILS": 401.7,
+   "INR": 14.2,
+   "ISK": 10.41,
+   "MXN": 66.65,
+   "MYR": 315.15,
+   "NOK": 132.63,
+   "NZD": 708.64,
+   "PHP": 20.6,
+   "PLN": 320.42,
+   "RON": 266.48,
+   "SEK": 126.88,
+   "SGD": 1018.12,
+   "THB": 38.76,
+   "TRY": 25.88,
+   "ZAR": 75.47
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "from": "ECB"
  },
  "stats": {
-  "added": 19,
-  "back": 5,
-  "changed": 198,
-  "drops": 197,
-  "rises": 1,
+  "added": 24,
+  "back": 0,
+  "changed": 187,
+  "drops": 12,
+  "rises": 175,
   "recur": 0,
-  "vanished": 12,
+  "vanished": 37,
   "held": [],
   "flood": []
  },
@@ -67,16 +67,16 @@
   },
   "rakuma": {
    "ok": true,
-   "read": 613,
-   "kept": 613,
+   "read": 611,
+   "kept": 611,
    "complete": true,
    "pages": 16,
    "sec": 38
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 65,
-   "kept": 65,
+   "read": 74,
+   "kept": 74,
    "complete": true,
    "pages": 2,
    "sec": 5
@@ -87,34 +87,37 @@
    "error": "www.2ndstreet.jp: robots.txt answered HTTP 403 — not reading the site"
   },
   "ff_brand": {
-   "ok": false,
-   "refused": false,
-   "error": "first page yielded no listings — markup changed or the page is blocked (see _diag.json)"
+   "ok": true,
+   "read": 40,
+   "kept": 40,
+   "complete": false,
+   "pages": 1,
+   "sec": 2
   },
   "mercari_jp": {
    "ok": true,
    "read": 471,
    "kept": 471,
    "complete": true,
-   "pages": 7,
-   "sec": 100
+   "pages": 8,
+   "sec": 139
   },
   "ff_new": {
    "ok": true,
-   "kept": 0,
-   "candidates": 1,
-   "read": 0,
+   "kept": 4,
+   "candidates": 4,
+   "read": 4,
    "notBrand": 0,
-   "pages": 21,
+   "pages": 39,
    "reached": true,
-   "newest": "2026-12-02T19:59:56.000Z",
+   "newest": "2026-12-04T19:59:44.000Z",
    "complete": false,
-   "sec": 51
+   "sec": 106
   },
   "ff_check": {
    "ok": true,
    "checked": 40,
-   "sec": 133
+   "sec": 100
   },
   "grailed": {
    "ok": true,
@@ -132,12 +135,12 @@
   }
  },
  "counts": {
-  "entries": 3432,
-  "items": 2088,
+  "entries": 3456,
+  "items": 2073,
   "grouped": 17,
-  "fresh": 19,
-  "changed": 198,
+  "fresh": 24,
+  "changed": 187,
   "sold": 60,
-  "gone": 1199
+  "gone": 1228
  }
 }

@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-12-04T23:57:01.279Z",
- "day": "2026-12-05",
+ "startedAt": "2026-12-05T23:16:44.225Z",
+ "day": "2026-12-06",
  "sources": {
   "yahoo_auctions": {
    "ok": true,
-   "read": 80,
-   "kept": 80,
+   "read": 71,
+   "kept": 71,
    "complete": true,
    "pages": 4,
    "sec": 19
@@ -19,20 +19,17 @@
    "sec": 10
   },
   "rakuma": {
-   "ok": true,
-   "read": 611,
-   "kept": 611,
-   "complete": true,
-   "pages": 16,
-   "sec": 38
+   "ok": false,
+   "refused": true,
+   "error": "fril.jp: robots.txt answered HTTP 403 — not reading the site"
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 74,
-   "kept": 74,
+   "read": 73,
+   "kept": 73,
    "complete": true,
    "pages": 2,
-   "sec": 5
+   "sec": 4
   },
   "secondstreet": {
    "ok": false,
@@ -45,38 +42,38 @@
    "kept": 40,
    "complete": false,
    "pages": 1,
-   "sec": 2
+   "sec": 1
   },
   "mercari_jp": {
    "ok": true,
-   "read": 471,
-   "kept": 471,
+   "read": 475,
+   "kept": 475,
    "complete": true,
    "pages": 8,
-   "sec": 139
+   "sec": 117
   },
   "ff_new": {
    "ok": true,
-   "kept": 4,
-   "candidates": 4,
-   "read": 4,
+   "kept": 3,
+   "candidates": 3,
+   "read": 3,
    "notBrand": 0,
-   "pages": 39,
+   "pages": 18,
    "reached": true,
-   "newest": "2026-12-04T19:59:44.000Z",
+   "newest": "2026-12-05T19:59:52.000Z",
    "complete": false,
-   "sec": 106
+   "sec": 51
   },
   "ff_check": {
    "ok": true,
-   "checked": 40,
-   "sec": 100
+   "checked": 22,
+   "sec": 55
   },
   "grailed": {
    "ok": true,
-   "kept": 1646,
-   "cards": 1646,
-   "total": 1646,
+   "kept": 1560,
+   "cards": 1560,
+   "total": 1560,
    "calls": 15,
    "complete": true,
    "via": "search",
@@ -87,5 +84,5 @@
    "skipped": "EBAY_CLIENT_ID / EBAY_CLIENT_SECRET not set"
   }
  },
- "finishedAt": "2026-12-05T00:04:40.357Z"
+ "finishedAt": "2026-12-05T23:21:43.091Z"
 }

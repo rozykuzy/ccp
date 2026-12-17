@@ -1,49 +1,49 @@
 {
- "day": "2026-12-17",
- "issue": 80,
+ "day": "2026-12-18",
+ "issue": 81,
  "rates": {
-  "USD": 1352,
-  "GBP": 1725,
-  "EUR": 1447,
+  "USD": 1345,
+  "GBP": 1718,
+  "EUR": 1440,
   "JPY": 834,
   "more": {
-   "AUD": 865.07,
-   "BRL": 234.9,
-   "CAD": 935.68,
-   "CHF": 1551.2,
-   "CNY": 201.36,
-   "CZK": 59,
-   "DKK": 193.51,
-   "HKD": 172.51,
+   "AUD": 865.96,
+   "BRL": 235.04,
+   "CAD": 931.25,
+   "CHF": 1548.25,
+   "CNY": 200.53,
+   "CZK": 58.79,
+   "DKK": 192.65,
+   "HKD": 171.65,
    "HUF": 3.94,
    "IDR": 0.07,
-   "ILS": 400,
-   "INR": 14.68,
-   "ISK": 10.59,
-   "MXN": 68.04,
-   "MYR": 323.25,
-   "NOK": 133.5,
-   "NZD": 721.23,
-   "PHP": 21.11,
-   "PLN": 323.76,
-   "RON": 270.55,
-   "SEK": 127.25,
-   "SGD": 1037.47,
-   "THB": 39.76,
-   "TRY": 26.35,
-   "ZAR": 76.47
+   "ILS": 399.68,
+   "INR": 14.57,
+   "ISK": 10.56,
+   "MXN": 67.71,
+   "MYR": 321.48,
+   "NOK": 133.85,
+   "NZD": 717.54,
+   "PHP": 20.96,
+   "PLN": 323.16,
+   "RON": 269.23,
+   "SEK": 127.05,
+   "SGD": 1032.98,
+   "THB": 39.51,
+   "TRY": 26.21,
+   "ZAR": 76.05
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "from": "ECB"
  },
  "stats": {
-  "added": 24,
-  "back": 3,
-  "changed": 23,
-  "drops": 22,
-  "rises": 1,
+  "added": 28,
+  "back": 1,
+  "changed": 196,
+  "drops": 190,
+  "rises": 6,
   "recur": 0,
-  "vanished": 13,
+  "vanished": 9,
   "held": [],
   "flood": []
  },
@@ -51,8 +51,8 @@
  "sources": {
   "yahoo_auctions": {
    "ok": true,
-   "read": 86,
-   "kept": 86,
+   "read": 84,
+   "kept": 84,
    "complete": true,
    "pages": 4,
    "sec": 19
@@ -67,19 +67,19 @@
   },
   "rakuma": {
    "ok": true,
-   "read": 845,
-   "kept": 845,
+   "read": 842,
+   "kept": 842,
    "complete": true,
    "pages": 22,
    "sec": 53
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 69,
-   "kept": 69,
+   "read": 72,
+   "kept": 72,
    "complete": true,
    "pages": 2,
-   "sec": 4
+   "sec": 5
   },
   "secondstreet": {
    "ok": false,
@@ -96,38 +96,38 @@
   },
   "mercari_jp": {
    "ok": true,
-   "read": 466,
-   "kept": 466,
+   "read": 475,
+   "kept": 475,
    "complete": true,
-   "pages": 7,
-   "sec": 98
+   "pages": 8,
+   "sec": 112
   },
   "ff_new": {
    "ok": true,
-   "kept": 0,
-   "candidates": 1,
-   "read": 0,
+   "kept": 5,
+   "candidates": 6,
+   "read": 5,
    "notBrand": 0,
    "pages": 20,
    "reached": true,
-   "newest": "2026-12-16T19:59:48.000Z",
+   "newest": "2026-12-17T19:59:20.000Z",
    "complete": false,
-   "sec": 49
+   "sec": 61
   },
   "ff_check": {
    "ok": true,
-   "checked": 23,
-   "sec": 57
+   "checked": 26,
+   "sec": 65
   },
   "grailed": {
    "ok": true,
-   "kept": 1578,
-   "cards": 1578,
-   "total": 1578,
+   "kept": 1576,
+   "cards": 1576,
+   "total": 1576,
    "calls": 15,
    "complete": true,
    "via": "search",
-   "sec": 42
+   "sec": 35
   },
   "ebay": {
    "ok": false,
@@ -135,12 +135,12 @@
   }
  },
  "counts": {
-  "entries": 3650,
-  "items": 2023,
+  "entries": 3678,
+  "items": 2038,
   "grouped": 17,
-  "fresh": 24,
-  "changed": 23,
+  "fresh": 28,
+  "changed": 196,
   "sold": 60,
-  "gone": 1284
+  "gone": 1216
  }
 }

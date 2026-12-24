@@ -1,38 +1,38 @@
 {
- "startedAt": "2026-12-23T21:57:56.043Z",
- "day": "2026-12-24",
+ "startedAt": "2026-12-24T22:00:42.952Z",
+ "day": "2026-12-25",
  "sources": {
   "yahoo_auctions": {
    "ok": true,
-   "read": 77,
-   "kept": 77,
+   "read": 75,
+   "kept": 75,
    "complete": true,
    "pages": 4,
-   "sec": 20
+   "sec": 19
   },
   "yahoo_closed": {
    "ok": true,
-   "read": 63,
-   "kept": 63,
+   "read": 61,
+   "kept": 61,
    "complete": true,
    "pages": 4,
    "sec": 20
   },
   "rakuma": {
    "ok": true,
-   "read": 836,
-   "kept": 836,
-   "complete": false,
-   "pages": 21,
-   "sec": 77
+   "read": 838,
+   "kept": 838,
+   "complete": true,
+   "pages": 22,
+   "sec": 53
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 70,
-   "kept": 70,
+   "read": 67,
+   "kept": 67,
    "complete": true,
    "pages": 2,
-   "sec": 6
+   "sec": 5
   },
   "secondstreet": {
    "ok": false,
@@ -45,38 +45,38 @@
    "kept": 40,
    "complete": false,
    "pages": 1,
-   "sec": 2
+   "sec": 1
   },
   "mercari_jp": {
    "ok": true,
-   "read": 464,
-   "kept": 464,
-   "complete": true,
-   "pages": 7,
-   "sec": 104
+   "read": 478,
+   "kept": 478,
+   "complete": false,
+   "pages": 9,
+   "sec": 179
   },
   "ff_new": {
    "ok": true,
-   "kept": 2,
-   "candidates": 3,
-   "read": 2,
+   "kept": 1,
+   "candidates": 1,
+   "read": 1,
    "notBrand": 0,
-   "pages": 21,
+   "pages": 17,
    "reached": true,
-   "newest": "2026-12-23T19:59:53.000Z",
+   "newest": "2026-12-24T19:59:35.000Z",
    "complete": false,
-   "sec": 56
+   "sec": 44
   },
   "ff_check": {
    "ok": true,
-   "checked": 29,
-   "sec": 72
+   "checked": 22,
+   "sec": 55
   },
   "grailed": {
    "ok": true,
-   "kept": 1575,
-   "cards": 1575,
-   "total": 1575,
+   "kept": 1577,
+   "cards": 1577,
+   "total": 1577,
    "calls": 15,
    "complete": true,
    "via": "search",
@@ -87,5 +87,5 @@
    "skipped": "EBAY_CLIENT_ID / EBAY_CLIENT_SECRET not set"
   }
  },
- "finishedAt": "2026-12-23T22:04:28.263Z"
+ "finishedAt": "2026-12-24T22:07:35.119Z"
 }

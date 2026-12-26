@@ -1,6 +1,6 @@
 {
- "day": "2026-12-26",
- "issue": 89,
+ "day": "2026-12-27",
+ "issue": 90,
  "rates": {
   "USD": 1335,
   "GBP": 1705,
@@ -37,49 +37,49 @@
   "from": "ECB"
  },
  "stats": {
-  "added": 25,
+  "added": 14,
   "back": 0,
-  "changed": 23,
-  "drops": 19,
-  "rises": 4,
+  "changed": 14,
+  "drops": 13,
+  "rises": 1,
   "recur": 0,
   "vanished": 13,
   "held": [],
   "flood": []
  },
- "soldAdded": 0,
+ "soldAdded": 2,
  "sources": {
   "yahoo_auctions": {
    "ok": true,
-   "read": 80,
-   "kept": 80,
+   "read": 78,
+   "kept": 78,
    "complete": true,
    "pages": 4,
    "sec": 19
   },
   "yahoo_closed": {
    "ok": true,
-   "read": 60,
-   "kept": 60,
+   "read": 62,
+   "kept": 62,
    "complete": true,
    "pages": 4,
    "sec": 20
   },
   "rakuma": {
    "ok": true,
-   "read": 842,
-   "kept": 842,
-   "complete": true,
-   "pages": 22,
-   "sec": 54
+   "read": 838,
+   "kept": 838,
+   "complete": false,
+   "pages": 21,
+   "sec": 78
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 73,
-   "kept": 73,
+   "read": 74,
+   "kept": 74,
    "complete": true,
    "pages": 2,
-   "sec": 5
+   "sec": 6
   },
   "secondstreet": {
    "ok": false,
@@ -96,34 +96,34 @@
   },
   "mercari_jp": {
    "ok": true,
-   "read": 480,
-   "kept": 480,
+   "read": 479,
+   "kept": 479,
    "complete": true,
    "pages": 9,
-   "sec": 180
+   "sec": 179
   },
   "ff_new": {
    "ok": true,
-   "kept": 2,
-   "candidates": 2,
-   "read": 2,
+   "kept": 0,
+   "candidates": 0,
+   "read": 0,
    "notBrand": 0,
-   "pages": 14,
+   "pages": 16,
    "reached": true,
-   "newest": "2026-12-25T19:59:59.000Z",
+   "newest": "2026-12-26T19:59:47.000Z",
    "complete": false,
    "sec": 39
   },
   "ff_check": {
    "ok": true,
-   "checked": 29,
-   "sec": 72
+   "checked": 30,
+   "sec": 75
   },
   "grailed": {
    "ok": true,
-   "kept": 1579,
-   "cards": 1579,
-   "total": 1579,
+   "kept": 1581,
+   "cards": 1581,
+   "total": 1581,
    "calls": 15,
    "complete": true,
    "via": "search",
@@ -135,12 +135,12 @@
   }
  },
  "counts": {
-  "entries": 3796,
-  "items": 2050,
+  "entries": 3810,
+  "items": 2048,
   "grouped": 16,
-  "fresh": 25,
-  "changed": 23,
-  "sold": 69,
-  "gone": 1054
+  "fresh": 14,
+  "changed": 14,
+  "sold": 71,
+  "gone": 1058
  }
 }

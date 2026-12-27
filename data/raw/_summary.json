@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-12-26T20:56:44.626Z",
- "day": "2026-12-27",
+ "startedAt": "2026-12-27T21:28:06.364Z",
+ "day": "2026-12-28",
  "sources": {
   "yahoo_auctions": {
    "ok": true,
-   "read": 78,
-   "kept": 78,
+   "read": 77,
+   "kept": 77,
    "complete": true,
    "pages": 4,
    "sec": 19
@@ -20,19 +20,19 @@
   },
   "rakuma": {
    "ok": true,
-   "read": 838,
-   "kept": 838,
-   "complete": false,
-   "pages": 21,
-   "sec": 78
+   "read": 841,
+   "kept": 841,
+   "complete": true,
+   "pages": 22,
+   "sec": 53
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 74,
-   "kept": 74,
+   "read": 73,
+   "kept": 73,
    "complete": true,
    "pages": 2,
-   "sec": 6
+   "sec": 4
   },
   "secondstreet": {
    "ok": false,
@@ -49,43 +49,43 @@
   },
   "mercari_jp": {
    "ok": true,
-   "read": 479,
-   "kept": 479,
+   "read": 477,
+   "kept": 477,
    "complete": true,
    "pages": 9,
-   "sec": 179
+   "sec": 172
   },
   "ff_new": {
    "ok": true,
-   "kept": 0,
-   "candidates": 0,
-   "read": 0,
+   "kept": 1,
+   "candidates": 1,
+   "read": 1,
    "notBrand": 0,
-   "pages": 16,
+   "pages": 17,
    "reached": true,
-   "newest": "2026-12-26T19:59:47.000Z",
+   "newest": "2026-12-27T19:59:50.000Z",
    "complete": false,
-   "sec": 39
+   "sec": 44
   },
   "ff_check": {
    "ok": true,
-   "checked": 30,
-   "sec": 75
+   "checked": 20,
+   "sec": 50
   },
   "grailed": {
    "ok": true,
-   "kept": 1581,
-   "cards": 1581,
-   "total": 1581,
+   "kept": 1570,
+   "cards": 1570,
+   "total": 1570,
    "calls": 15,
    "complete": true,
    "via": "search",
-   "sec": 35
+   "sec": 36
   },
   "ebay": {
    "ok": false,
    "skipped": "EBAY_CLIENT_ID / EBAY_CLIENT_SECRET not set"
   }
  },
- "finishedAt": "2026-12-26T21:04:16.670Z"
+ "finishedAt": "2026-12-27T21:34:45.481Z"
 }

@@ -1,38 +1,38 @@
 {
- "startedAt": "2026-12-30T22:47:59.228Z",
- "day": "2026-12-31",
+ "startedAt": "2026-12-31T22:42:01.580Z",
+ "day": "2027-01-01",
  "sources": {
   "yahoo_auctions": {
    "ok": true,
-   "read": 112,
-   "kept": 112,
+   "read": 120,
+   "kept": 120,
    "complete": true,
    "pages": 4,
    "sec": 19
   },
   "yahoo_closed": {
    "ok": true,
-   "read": 63,
-   "kept": 63,
+   "read": 61,
+   "kept": 61,
    "complete": true,
    "pages": 4,
    "sec": 20
   },
   "rakuma": {
    "ok": true,
-   "read": 854,
-   "kept": 854,
+   "read": 851,
+   "kept": 851,
    "complete": true,
    "pages": 22,
-   "sec": 54
+   "sec": 53
   },
   "yahoo_fleamarket": {
    "ok": true,
-   "read": 77,
-   "kept": 77,
+   "read": 78,
+   "kept": 78,
    "complete": true,
    "pages": 2,
-   "sec": 5
+   "sec": 4
   },
   "secondstreet": {
    "ok": false,
@@ -45,47 +45,47 @@
    "kept": 40,
    "complete": false,
    "pages": 1,
-   "sec": 2
+   "sec": 1
   },
   "mercari_jp": {
    "ok": true,
-   "read": 480,
-   "kept": 480,
-   "complete": false,
+   "read": 483,
+   "kept": 483,
+   "complete": true,
    "pages": 9,
-   "sec": 120
+   "sec": 145
   },
   "ff_new": {
    "ok": true,
-   "kept": 3,
-   "candidates": 3,
-   "read": 3,
+   "kept": 0,
+   "candidates": 0,
+   "read": 0,
    "notBrand": 0,
-   "pages": 22,
+   "pages": 18,
    "reached": true,
-   "newest": "2026-12-30T19:59:57.000Z",
+   "newest": "2026-12-31T20:00:08.000Z",
    "complete": false,
-   "sec": 61
+   "sec": 43
   },
   "ff_check": {
    "ok": true,
-   "checked": 23,
-   "sec": 57
+   "checked": 30,
+   "sec": 74
   },
   "grailed": {
    "ok": true,
-   "kept": 1563,
-   "cards": 1563,
-   "total": 1563,
+   "kept": 1568,
+   "cards": 1568,
+   "total": 1568,
    "calls": 15,
    "complete": true,
    "via": "search",
-   "sec": 40
+   "sec": 35
   },
   "ebay": {
    "ok": false,
    "skipped": "EBAY_CLIENT_ID / EBAY_CLIENT_SECRET not set"
   }
  },
- "finishedAt": "2026-12-30T22:54:17.914Z"
+ "finishedAt": "2026-12-31T22:48:36.714Z"
 }
